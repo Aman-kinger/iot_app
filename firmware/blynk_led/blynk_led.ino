@@ -4,11 +4,11 @@
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 
-char ssid[] = "JioFiber-102";
-char pass[] = "11223344";
+char ssid[] = "Airtel_SWIDO";
+char pass[] = "SESPL@12345";
 char auth[] = "rayznYaz--ud29qeW9dy1XFD2-oLA6m1";
 
-#define LED_PIN 2 
+#define LED_PIN 4 
 
 const char* ntpServer = "pool.ntp.org";
 const long gmtOffset_sec = 19800; // set your offset if needed
